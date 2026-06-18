@@ -1,0 +1,67 @@
+{
+  "patients": [
+    {
+      "id": "9BA5088D",
+      "name": "Alice Mwangi",
+      "age": 28,
+      "gender": "F",
+      "contact": "0712-111111",
+      "date": "2026-06-04",
+      "symptoms": [
+        "fever",
+        "cough"
+      ],
+      "diagnoses": [
+        {
+          "disease": "flu",
+          "confidence": 80.0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "42E8AAEC",
+      "name": "Brian Osei",
+      "age": 35,
+      "gender": "M",
+      "contact": "0712-222222",
+      "date": "2026-06-04",
+      "symptoms": [
+        "fever",
+        "headache",
+        "chills"
+      ],
+      "diagnoses": [
+        {
+          "disease": "malaria",
+          "confidence": 85.0
+        },
+        {
+          "disease": "flu",
+          "confidence": 40.0
+        }
+      ],
+      "notes": "Referred to district hospital"
+    },
+    {
+      "id": "FB936B9D",
+      "name": "Clara Ndungu",
+      "age": 42,
+      "gender": "F",
+      "contact": "0712-333333",
+      "date": "2026-06-04",
+      "symptoms": [
+        "cough",
+        "chest_pain",
+        "fever"
+      ],
+      "diagnoses": [
+        {
+          "disease": "pneumonia",
+          "confidence": 75.0
+        }
+      ],
+      "notes": "X-ray recommended"
+    }
+  ]
+}

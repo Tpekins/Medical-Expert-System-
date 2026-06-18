@@ -1,0 +1,60 @@
+{
+  "diseases": [
+    {
+      "id": "flu",
+      "conditions": ["fever", "cough"],
+      "conclusion": "flu",
+      "confidence": 0.80,
+      "actions": ["rest_for_5_to_7_days", "stay_home", "drink_fluids", "take_paracetamol"]
+    },
+    {
+      "id": "malaria",
+      "conditions": ["fever", "headache", "chills"],
+      "conclusion": "malaria",
+      "confidence": 0.85,
+      "actions": ["see_doctor_immediately", "take_antimalarial_medication", "stay_hydrated"]
+    },
+    {
+      "id": "pneumonia",
+      "conditions": ["cough", "chest_pain", "fever"],
+      "conclusion": "pneumonia",
+      "confidence": 0.75,
+      "actions": ["see_doctor", "take_prescribed_antibiotics", "rest", "monitor_breathing"]
+    },
+    {
+      "id": "typhoid",
+      "conditions": ["fever", "abdominal_pain", "weakness"],
+      "conclusion": "typhoid",
+      "confidence": 0.80,
+      "actions": ["see_doctor", "take_antibiotics", "maintain_hydration", "avoid_raw_food"]
+    },
+    {
+      "id": "covid19",
+      "conditions": ["fever", "cough", "loss_of_taste", "loss_of_smell"],
+      "conclusion": "covid19",
+      "confidence": 0.90,
+      "actions": ["self_isolate_10_days", "monitor_oxygen_levels", "contact_healthcare_provider", "rest"]
+    }
+  ],
+  "chain_rules": [
+    {"if": "flu",       "then": "rest"},
+    {"if": "rest",      "then": "stay_home"},
+    {"if": "stay_home", "then": "monitor_temperature"},
+    {"if": "malaria",   "then": "see_doctor"},
+    {"if": "pneumonia", "then": "see_doctor"},
+    {"if": "typhoid",   "then": "see_doctor"},
+    {"if": "covid19",   "then": "isolate"},
+    {"if": "isolate",   "then": "notify_close_contacts"}
+  ],
+  "symptoms": [
+    "fever",
+    "cough",
+    "headache",
+    "chills",
+    "chest_pain",
+    "abdominal_pain",
+    "weakness",
+    "loss_of_taste",
+    "loss_of_smell"
+  ]
+}
